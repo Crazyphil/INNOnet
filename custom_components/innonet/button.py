@@ -9,7 +9,6 @@ async def async_setup_entry(hass, entry, async_add_entities):
     """Button Entität anlegen."""
     coordinator = hass.data[DOMAIN][entry.entry_id]
     
-    # Füge den Aktualisierungs-Button hinzu
     async_add_entities([InnoNetUpdateButton(coordinator, entry)])
 
 class InnoNetUpdateButton(CoordinatorEntity, ButtonEntity):
