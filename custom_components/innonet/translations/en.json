@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "sensor": {
+      "innonet": {
+        "total_price": {
+          "name": "Total Price"
+        },
+        "next_sun_window_start": {
+          "name": "Next Sun Window Start"
+        },
+        "next_sun_window_end": {
+          "name": "Next Sun Window End"
+        },
+        "tariff": {
+          "name": "Tariff"
+        }
+      }
+    },
+    "binary_sensor": {
+      "innonet": {
+        "sun_window_active": {
+          "name": "Sun Window Active"
+        }
+      }
+    },
+    "button": {
+      "innonet": {
+        "update_now": {
+          "name": "Update Now"
+        }
+      }
+    }
+  },
+  "services": {
+    "import_historical_energy": {
+      "name": "Import historical energy",
+      "description": "Imports historical energy data from INNOnet for a given number of days. Existing data will be replaced.",
+      "fields": {
+        "days_back": {
+          "name": "Days back",
+          "description": "Number of days to look back for historical data (1-1,825 days)."
+        }
+      }
+    }
+  }
+}

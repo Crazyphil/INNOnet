@@ -1,0 +1,13 @@
+import_historical_energy:
+  name: Import historical energy
+  description: Imports historical energy data from INNOnet for a given number of days.
+  fields:
+    days_back:
+      name: Days back
+      description: Number of days to look back for historical data.
+      required: false
+      example: 7
+      selector:
+        number:
+          min: 1
+          max: 365
