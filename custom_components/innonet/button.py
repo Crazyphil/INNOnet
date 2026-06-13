@@ -31,7 +31,7 @@ class InnoNetUpdateButton(CoordinatorEntity, ButtonEntity):
             name="INNOnet",
             manufacturer="INNOnet",
             model="Service API",
-            configuration_url="https://app-innonnetwebtsm-dev.azurewebsites.net/",
+            configuration_url="https://innonet.projekte.fh-hagenberg.at/",
         )
 
     async def async_press(self) -> None:

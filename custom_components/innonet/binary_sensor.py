@@ -38,7 +38,7 @@ class InnoNetSunActiveSensor(CoordinatorEntity, BinarySensorEntity):
             name="INNOnet",
             manufacturer="INNOnet",
             model="Service API",
-            configuration_url="https://app-innonnetwebtsm-dev.azurewebsites.net/",
+            configuration_url="https://innonet.projekte.fh-hagenberg.at/",
         )
 
     @property
